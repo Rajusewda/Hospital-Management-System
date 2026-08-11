@@ -6,9 +6,9 @@ appointments, admissions, wards, beds, treatments, and billing.
 
 ## Screenshots
 
-| Dashboard | Patient Admission |
+| Dashboard | Doctors |
 |---|---|
-| ![Dashboard](docs/screenshots/dashboard.png) | ![Admission](docs/screenshots/admission.png) |
+| ![Dashboard](docs/screenshots/dashboard.png) | ![Doctors](docs/screenshots/doctors.png) |
 
 | Book Appointment | Billing |
 |---|---|
