@@ -1,0 +1,47 @@
+<template>
+    <aside class="sidebar">
+        <div class="logo">
+            <lightning-icon icon-name="utility:health" size="medium" alternative-text="Hospital">
+            </lightning-icon>
+            <span>Hospital</span>
+        </div>
+        <ul class="menu">
+            <li class={dashboardClass} data-page="dashboard" onclick={navigate}>
+                <lightning-icon icon-name="utility:dashboard" size="small"></lightning-icon>
+                <span>Dashboard</span>
+            </li>
+            <li class={patientClass} data-page="patient" onclick={navigate}>
+                <lightning-icon icon-name="standard:person_account" size="small"></lightning-icon>
+                <span>Patients</span>
+            </li>
+            <li class={appointmentClass} data-page="appointment" onclick={navigate}>
+                <lightning-icon icon-name="utility:event" size="small"></lightning-icon>
+                <span>Appointments</span>
+            </li>
+            <li class={admissionClass} data-page="admission" onclick={navigate}>
+                <lightning-icon icon-name="utility:add" size="small"></lightning-icon>
+                <span>Admissions</span>
+            </li>
+            <li class={doctorClass} data-page="doctor" onclick={navigate}>
+                <lightning-icon icon-name="standard:people" size="small"></lightning-icon>
+                <span>Doctors</span>
+            </li>
+            <li class={wardClass} data-page="ward" onclick={navigate}>
+                <lightning-icon icon-name="utility:company" size="small"></lightning-icon>
+                <span>Wards</span>
+            </li>
+            <li class={bedClass} data-page="bed" onclick={navigate}>
+                <lightning-icon icon-name="utility:apps" size="small"></lightning-icon>
+                <span>Beds</span>
+            </li>
+            <li class={treatmentClass} data-page="treatment" onclick={navigate}>
+                <lightning-icon icon-name="utility:checkin" size="small"></lightning-icon>
+                <span>Treatments</span>
+            </li>
+            <li class={billingClass} data-page="billing" onclick={navigate}>
+                <lightning-icon icon-name="utility:moneybag" size="small"></lightning-icon>
+                <span>Billing</span>
+            </li>
+        </ul>
+    </aside>
+</template>

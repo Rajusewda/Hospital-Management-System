@@ -1,0 +1,27 @@
+<template>
+    <div class="lookup-container slds-form-element">
+        <lightning-input
+            label={label}
+            value={displayValue}
+            placeholder={placeholder}
+            disabled={isDisabled}
+            onfocus={handleFocus}
+            onblur={handleBlur}
+            required={required}
+        ></lightning-input>
+
+        <template if:true={showResults}>
+            <div class="slds-dropdown slds-dropdown_fluid lookup-dropdown">
+                <template for:each={results} for:item="result">
+                    <div key={result.Id} class="slds-p-around_x-small lookup-item" data-id={result.Id}
+                        onmousedown={handleSelect}>
+                        {result.displayLabel}
+                    </div>
+                </template>
+                <template if:true={noResults}>
+                    <div class="slds-p-around_x-small slds-text-color_weak">This patient has no admissions on file.</div>
+                </template>
+            </div>
+        </template>
+    </div>
+</template>

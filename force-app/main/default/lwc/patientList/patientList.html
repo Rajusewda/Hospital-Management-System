@@ -1,0 +1,33 @@
+<template>
+
+    <lightning-card title="Patients" icon-name="standard:person_account">
+
+        <div class="slds-p-around_medium">
+
+            <div class="toolbar">
+
+                <lightning-input type="search" placeholder="Search Patient..." value={searchKey}
+                    onchange={handleSearch}>
+                </lightning-input>
+
+                <lightning-button label="Refresh" icon-name="utility:refresh" onclick={loadPatients}>
+                </lightning-button>
+
+            </div>
+
+            <template if:true={patients}>
+
+                <lightning-datatable key-field="Id" data={patients} columns={columns} hide-checkbox-column>
+                </lightning-datatable>
+
+            </template>
+
+            <template if:true={isLoading}>
+                <lightning-spinner alternative-text="Loading"></lightning-spinner>
+            </template>
+
+        </div>
+
+    </lightning-card>
+
+</template>

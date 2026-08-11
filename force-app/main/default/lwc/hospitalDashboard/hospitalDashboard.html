@@ -1,0 +1,49 @@
+<template>
+
+    <div class="dashboard">
+
+        <div class="dashboard-header">
+            <div>
+                <h1 class="title">Hospital Overview</h1>
+                <p class="subtitle">Real-time snapshot of today's operations</p>
+            </div>
+
+            <div class="status-pill">
+                <span class="pulse-dot"></span>
+                <span class="status-text">Live</span>
+                <template if:true={lastUpdated}>
+                    <span class="updated-text">· updated {lastUpdated}</span>
+                </template>
+            </div>
+        </div>
+
+        <template if:true={isLoading}>
+            <div class="state-panel">
+                <lightning-spinner alternative-text="Loading dashboard" size="medium"></lightning-spinner>
+            </div>
+        </template>
+
+        <template if:true={hasError}>
+            <div class="state-panel error-panel">
+                Couldn't load live metrics right now. Please refresh the page.
+            </div>
+        </template>
+
+        <template if:false={isLoading}>
+            <div class="card-grid">
+                <template for:each={cards} for:item="card">
+                    <div key={card.key} class={card.accent} data-page={card.page}
+                        data-object-api-name={card.objectApiName} onclick={handleCardClick} tabindex="0">
+                        <div class="card-icon">
+                            <lightning-icon icon-name={card.icon} size="small" variant="inverse"></lightning-icon>
+                        </div>
+                        <div class="card-value">{card.value}</div>
+                        <div class="card-label">{card.label}</div>
+                    </div>
+                </template>
+            </div>
+        </template>
+
+    </div>
+
+</template>

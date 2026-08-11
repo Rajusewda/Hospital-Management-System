@@ -1,0 +1,98 @@
+<template>
+
+    <lightning-card title="Patient Details" icon-name="standard:person_account">
+
+        <div class="slds-p-around_large">
+
+            <!-- Patient Information -->
+
+            <h2 class="sectionHeading">
+                Patient Information
+            </h2>
+
+            <lightning-layout multiple-rows>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <p><strong>Patient ID</strong></p>
+                    <p>{patient.Patient_ID__c}</p>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <p><strong>Patient Name</strong></p>
+                    <p>{patient.Name}</p>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <p><strong>DOB</strong></p>
+                    <p>{patient.DOB__c}</p>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <p><strong>Age</strong></p>
+                    <p>{patient.Age__c}</p>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <p><strong>Gender</strong></p>
+                    <p>{patient.Gender__c}</p>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <p><strong>Blood Group</strong></p>
+                    <p>{patient.Blood_Group__c}</p>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <p><strong>Status</strong></p>
+                    <p>{patient.Status__c}</p>
+                </lightning-layout-item>
+
+            </lightning-layout>
+
+            <hr />
+
+            <!-- Contact Information -->
+
+            <h2 class="sectionHeading">
+                Contact Information
+            </h2>
+
+            <lightning-layout multiple-rows>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <p><strong>Mobile</strong></p>
+                    <p>{patient.Mobile__c}</p>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <p><strong>Emergency Contact</strong></p>
+                    <p>{patient.Emergency_Contact__c}</p>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <p><strong>Email</strong></p>
+                    <p>{patient.Email__c}</p>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="12" padding="around-small">
+                    <p><strong>Address</strong></p>
+                    <p>{patient.Address__c}</p>
+                </lightning-layout-item>
+
+            </lightning-layout>
+
+            <div class="buttonSection">
+
+                <lightning-button label="Back">
+                </lightning-button>
+
+                <lightning-button variant="brand" label="Edit Patient" class="slds-m-left_small">
+                </lightning-button>
+
+            </div>
+
+        </div>
+
+    </lightning-card>
+
+</template>

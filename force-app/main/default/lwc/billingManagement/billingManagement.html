@@ -1,0 +1,101 @@
+<template>
+
+    <lightning-card title="Billing Management" icon-name="standard:orders">
+
+        <div class="slds-p-around_large">
+
+            <lightning-layout multiple-rows>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <c-patient-lookup label="Patient" required onselect={handlePatientSelect}></c-patient-lookup>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <c-admission-lookup label="Admission" patient-id={bill.Patient__c} required
+                        onselect={handleAdmissionSelect}></c-admission-lookup>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <lightning-input type="date" label="Bill Date" value={bill.Bill_Date__c} data-field="Bill_Date__c"
+                        min={todayDate} onchange={handleChange}>
+                    </lightning-input>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <lightning-input type="number" label="Bed Charges" value={bill.Bed_Charges__c}
+                        data-field="Bed_Charges__c" onchange={handleChange}>
+                    </lightning-input>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <lightning-input type="number" label="Treatment Charges" value={bill.Treatment_Charges__c}
+                        data-field="Treatment_Charges__c" onchange={handleChange}>
+                    </lightning-input>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <lightning-input type="number" label="Medicine Charges" value={bill.Medicine_Charges__c}
+                        data-field="Medicine_Charges__c" onchange={handleChange}>
+                    </lightning-input>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <lightning-input type="number" label="Other Charges" value={bill.Other_Charges__c}
+                        data-field="Other_Charges__c" onchange={handleChange}>
+                    </lightning-input>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <lightning-input type="number" label="Consultation Fee" value={bill.Consultation_Fee__c}
+                        data-field="Consultation_Fee__c" onchange={handleChange}>
+                    </lightning-input>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <lightning-input type="number" label="Room Charge" value={bill.Room_Charge__c}
+                        data-field="Room_Charge__c" onchange={handleChange}>
+                    </lightning-input>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <lightning-input type="number" label="Medicine Cost" value={bill.Medicine_Cost__c}
+                        data-field="Medicine_Cost__c" onchange={handleChange}>
+                    </lightning-input>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <lightning-input type="checkbox" label="Paid" checked={bill.Paid__c} data-field="Paid__c"
+                        onchange={handleCheckboxChange}>
+                    </lightning-input>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <lightning-input type="number" label="Total Amount (auto-calculated)"
+                        value={bill.Total_Amount__c} data-field="Total_Amount__c" disabled>
+                    </lightning-input>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <lightning-combobox label="Payment Status" value={bill.Payment_Status__c}
+                        options={paymentStatusOptions} data-field="Payment_Status__c" onchange={handleChange}>
+                    </lightning-combobox>
+                </lightning-layout-item>
+
+            </lightning-layout>
+
+            <div class="buttonSection">
+
+                <lightning-button label="Reset" onclick={handleReset} disabled={isSaving}>
+                </lightning-button>
+
+                <lightning-button variant="brand" label="Generate Bill" onclick={handleSave} class="slds-m-left_small"
+                    disabled={isSaving}>
+                </lightning-button>
+
+            </div>
+
+        </div>
+
+    </lightning-card>
+
+</template>

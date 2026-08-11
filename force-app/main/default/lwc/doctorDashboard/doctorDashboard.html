@@ -1,0 +1,56 @@
+<template>
+    <lightning-card title="Doctor Dashboard" icon-name="standard:people">
+
+        <template if:true={isLoading}>
+            <lightning-spinner alternative-text="Loading" size="small"></lightning-spinner>
+        </template>
+
+        <template if:true={hasError}>
+            <div class="slds-p-around_medium slds-text-color_error">
+                Couldn't load dashboard metrics. Please refresh and try again.
+            </div>
+        </template>
+
+        <div class="dashboard">
+
+            <div class="card">
+                <lightning-icon icon-name="standard:appointment" size="small"></lightning-icon>
+                <h2>{todayAppointments}</h2>
+                <p>Today's Appointments</p>
+            </div>
+
+            <div class="card">
+                <lightning-icon icon-name="standard:patient" size="small"></lightning-icon>
+                <h2>{activePatients}</h2>
+                <p>Active Patients</p>
+            </div>
+
+            <div class="card">
+                <lightning-icon icon-name="standard:scan_card" size="small"></lightning-icon>
+                <h2>{admittedPatients}</h2>
+                <p>Admitted Patients</p>
+            </div>
+
+            <div class="card">
+                <lightning-icon icon-name="standard:task" size="small"></lightning-icon>
+                <h2>{pendingTreatments}</h2>
+                <p>Pending Treatments</p>
+            </div>
+
+        </div>
+
+        <div class="button-section">
+
+            <lightning-button label="Appointments" variant="brand" onclick={openAppointments}>
+            </lightning-button>
+
+            <lightning-button label="Treatments" onclick={openTreatments}>
+            </lightning-button>
+
+            <lightning-button label="Patients" onclick={openPatients}>
+            </lightning-button>
+
+        </div>
+
+    </lightning-card>
+</template>

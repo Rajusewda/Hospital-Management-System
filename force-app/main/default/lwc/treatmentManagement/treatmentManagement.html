@@ -1,0 +1,69 @@
+<template>
+
+    <lightning-card title="Treatment Management" icon-name="standard:care_plan">
+
+        <div class="slds-p-around_large">
+
+            <lightning-layout multiple-rows>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <c-patient-lookup label="Patient" required onselect={handlePatientSelect}></c-patient-lookup>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <c-doctor-lookup label="Doctor" required onselect={handleDoctorSelect}></c-doctor-lookup>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <c-admission-lookup label="Admission" patient-id={treatment.Patient__c}
+                        onselect={handleAdmissionSelect}></c-admission-lookup>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <lightning-input type="date" label="Treatment Date" value={treatment.Treatment_Date__c}
+                        data-field="Treatment_Date__c" min={todayDate} onchange={handleChange}>
+                    </lightning-input>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="12" padding="around-small">
+                    <lightning-textarea label="Diagnosis" value={treatment.Diagnosis__c} data-field="Diagnosis__c"
+                        onchange={handleChange}>
+                    </lightning-textarea>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="12" padding="around-small">
+                    <lightning-textarea label="Treatment Details" value={treatment.Treatment_Details__c}
+                        data-field="Treatment_Details__c" onchange={handleChange}>
+                    </lightning-textarea>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="12" padding="around-small">
+                    <lightning-textarea label="Prescription" value={treatment.Prescription__c}
+                        data-field="Prescription__c" onchange={handleChange}>
+                    </lightning-textarea>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <lightning-combobox label="Status" value={treatment.Status__c} options={statusOptions}
+                        data-field="Status__c" onchange={handleChange}>
+                    </lightning-combobox>
+                </lightning-layout-item>
+
+            </lightning-layout>
+
+            <div class="buttonSection">
+
+                <lightning-button label="Reset" onclick={handleReset} disabled={isSaving}>
+                </lightning-button>
+
+                <lightning-button variant="brand" label="Save Treatment" onclick={handleSave} class="slds-m-left_small"
+                    disabled={isSaving}>
+                </lightning-button>
+
+            </div>
+
+        </div>
+
+    </lightning-card>
+
+</template>

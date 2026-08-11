@@ -1,0 +1,64 @@
+<template>
+
+    <lightning-card title="Book Appointment" icon-name="standard:event">
+
+        <div class="slds-p-around_large">
+
+            <lightning-layout multiple-rows>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <c-patient-lookup label="Patient" required onselect={handlePatientSelect}></c-patient-lookup>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <c-doctor-lookup label="Doctor" required onselect={handleDoctorSelect}></c-doctor-lookup>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <lightning-input type="date" label="Appointment Date" value={appointment.Appointment_Date__c}
+                        data-field="Appointment_Date__c" min={todayDate} onchange={handleChange} required>
+                    </lightning-input>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <lightning-input type="time" label="Appointment Time" value={appointment.Appointment_Time__c}
+                        data-field="Appointment_Time__c" onchange={handleChange} required>
+                    </lightning-input>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <lightning-combobox label="Visit Type" value={appointment.Visit_Type__c} options={visitTypeOptions}
+                        data-field="Visit_Type__c" onchange={handleChange}>
+                    </lightning-combobox>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="6" padding="around-small">
+                    <lightning-combobox label="Status" value={appointment.Status__c} options={statusOptions}
+                        data-field="Status__c" onchange={handleChange}>
+                    </lightning-combobox>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="12" padding="around-small">
+                    <lightning-textarea label="Notes" value={appointment.Notes__c} data-field="Notes__c"
+                        onchange={handleChange}>
+                    </lightning-textarea>
+                </lightning-layout-item>
+
+            </lightning-layout>
+
+            <div class="buttonSection">
+
+                <lightning-button label="Reset" onclick={handleReset} disabled={isSaving}>
+                </lightning-button>
+
+                <lightning-button variant="brand" label="Book Appointment" onclick={handleSave}
+                    class="slds-m-left_small" disabled={isSaving}>
+                </lightning-button>
+
+            </div>
+
+        </div>
+
+    </lightning-card>
+
+</template>

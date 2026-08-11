@@ -1,0 +1,65 @@
+<template>
+    <div class="hospital-app">
+
+        <!-- Header -->
+        <c-hospital-header></c-hospital-header>
+
+        <div class="main-container">
+
+            <!-- Sidebar -->
+            <c-hospital-sidebar onnavigate={handleNavigation}>
+            </c-hospital-sidebar>
+
+            <!-- Main Content -->
+            <div class="content">
+
+                <template lwc:if={isDashboard}>
+                    <c-hospital-dashboard onnavigate={handleNavigation}></c-hospital-dashboard>
+                </template>
+
+                <template lwc:elseif={isPatientRegistration}>
+                    <c-patient-registration></c-patient-registration>
+                </template>
+
+                <template lwc:elseif={isPatientList}>
+                    <c-patient-list></c-patient-list>
+                </template>
+
+                <template lwc:elseif={isAppointment}>
+                    <c-appointment-management></c-appointment-management>
+                </template>
+
+                <template lwc:elseif={isAdmission}>
+                    <c-admission-management></c-admission-management>
+                </template>
+
+                <template lwc:elseif={isDoctor}>
+                    <c-doctor-dashboard onnavigate={handleNavigation}></c-doctor-dashboard>
+                </template>
+
+                <template lwc:elseif={isWard}>
+                    <c-ward-management></c-ward-management>
+                </template>
+
+                <template lwc:elseif={isBed}>
+                    <c-bed-management></c-bed-management>
+                </template>
+
+                <template lwc:elseif={isTreatment}>
+                    <c-treatment-management></c-treatment-management>
+                </template>
+
+                <template lwc:elseif={isBilling}>
+                    <c-billing-management></c-billing-management>
+                </template>
+
+                <template lwc:else>
+                    <c-hospital-dashboard onnavigate={handleNavigation}></c-hospital-dashboard>
+                </template>
+
+            </div>
+
+        </div>
+
+    </div>
+</template>

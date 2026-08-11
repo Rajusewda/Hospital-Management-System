@@ -1,0 +1,76 @@
+<template>
+    <header class="header">
+
+        <div class="left-section">
+
+            <lightning-icon icon-name="utility:health" size="medium" alternative-text="Hospital">
+            </lightning-icon>
+
+            <div>
+                <h1>Hospital Management System</h1>
+                <p>Manage Patients, Doctors & Billing</p>
+            </div>
+
+        </div>
+
+        <div class="right-section">
+
+            <div class="notification-wrapper">
+                <lightning-button-icon icon-name="utility:notification" alternative-text="Notifications"
+                    variant="border-filled" onclick={handleBellClick}>
+                </lightning-button-icon>
+
+                <template if:true={showNotifications}>
+                    <div class="notification-panel">
+                        <div class="notification-panel-header">Notifications</div>
+
+                        <template if:true={isLoadingNotifications}>
+                            <lightning-spinner alternative-text="Loading" size="x-small"></lightning-spinner>
+                        </template>
+
+                        <template if:false={isLoadingNotifications}>
+                            <template if:true={hasNotifications}>
+                                <ul>
+                                    <template for:each={notifications} for:item="note">
+                                        <li key={note.key}>
+                                            <lightning-icon icon-name={note.icon} size="x-small"></lightning-icon>
+                                            <span>{note.text}</span>
+                                        </li>
+                                    </template>
+                                </ul>
+                            </template>
+                            <template if:false={hasNotifications}>
+                                <p class="no-notifications">You're all caught up.</p>
+                            </template>
+                        </template>
+                    </div>
+                </template>
+            </div>
+
+            <lightning-button-icon icon-name="utility:settings" alternative-text="Settings" variant="border-filled"
+                onclick={handleSettingsClick}>
+            </lightning-button-icon>
+
+            <div class="user-info">
+
+                <lightning-avatar fallback-icon-name="standard:user" size="small">
+                </lightning-avatar>
+
+                <div>
+
+                    <div class="user-name">
+                        {userName}
+                    </div>
+
+                    <div class="date">
+                        {today}
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+</template>
