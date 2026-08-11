@@ -1,0 +1,1298 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Translations xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customLabels>
+        <label><!-- Add Locations --></label>
+        <name>Quokka__RA_AddLocations</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Add New Location --></label>
+        <name>Quokka__RA_AddNewLocation</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Add New Location Set --></label>
+        <name>Quokka__RA_AddNewLocationSet</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Add New Position --></label>
+        <name>Quokka__RA_AddNewPosition</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Add New Skill --></label>
+        <name>Quokka__RA_AddNewSkill</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Add New Skill Set --></label>
+        <name>Quokka__RA_AddNewSkillSet</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Add Skills --></label>
+        <name>Quokka__RA_AddSkills</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- and --></label>
+        <name>Quokka__RA_And</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Announcement content --></label>
+        <name>Quokka__RA_AnnouncementContent</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Announcement content placeholder --></label>
+        <name>Quokka__RA_AnnouncementContentPlaceholder</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- App Access Error Message --></label>
+        <name>Quokka__RA_AppAccessErrorMessage</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Available --></label>
+        <name>Quokka__RA_Available</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Back --></label>
+        <name>Quokka__RA_Back</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Cancel --></label>
+        <name>Quokka__RA_Cancel</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- CandidateAlreadyLinked --></label>
+        <name>Quokka__RA_CandidateAlreadyLinked</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Candidate created --></label>
+        <name>Quokka__RA_CandidateCreated</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- CandidateAlreadyLinked --></label>
+        <name>Quokka__RA_CandidateLinked</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Candidate responsibilities --></label>
+        <name>Quokka__RA_CandidateResponsibilities</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Candidate responsibilities placeholder --></label>
+        <name>Quokka__RA_CandidateResponsibilitiesPlaceholder</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Choose next language --></label>
+        <name>Quokka__RA_ChooseNextLanguage</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- ChooseSites --></label>
+        <name>Quokka__RA_ChooseSites</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Choose your skills --></label>
+        <name>Quokka__RA_ChooseSkills</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Selected --></label>
+        <name>Quokka__RA_Chosen</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- RA_ClearSearch --></label>
+        <name>Quokka__RA_ClearSearch</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Clone Error --></label>
+        <name>Quokka__RA_CloneError</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Clone Job Offer --></label>
+        <name>Quokka__RA_CloneJobOffer</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Clone Success --></label>
+        <name>Quokka__RA_CloneSuccess</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Close --></label>
+        <name>Quokka__RA_Close</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Compliance text --></label>
+        <name>Quokka__RA_ComplianceText</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Create new location set --></label>
+        <name>Quokka__RA_CreateNewLocationSet</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Create new position --></label>
+        <name>Quokka__RA_CreateNewPosition</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Create new skills set --></label>
+        <name>Quokka__RA_CreateNewSkillSet</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Currency --></label>
+        <name>Quokka__RA_Currency</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Currency placeholder --></label>
+        <name>Quokka__RA_CurrencyPlaceholder</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Date input error message --></label>
+        <name>Quokka__RA_DateInputErrorMessage</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Error --></label>
+        <name>Quokka__RA_Error</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Error Message Save JobOffer --></label>
+        <name>Quokka__RA_ErrorMessageSaveJobOffer</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Generate links --></label>
+        <name>Quokka__RA_GenerateLinks</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Get links --></label>
+        <name>Quokka__RA_GetLinks</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Hide --></label>
+        <name>Quokka__RA_Hide</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Hide New Location Button --></label>
+        <name>Quokka__RA_HideNewLocationButton</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Hide New Skill Button --></label>
+        <name>Quokka__RA_HideNewSkillButton</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Hybrid work --></label>
+        <name>Quokka__RA_HybridWork</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Hybrid work days per week --></label>
+        <name>Quokka__RA_HybridWorkDaysPerWeek</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Infotip hybrid work --></label>
+        <name>Quokka__RA_HybridWorkInfotip</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Input error message --></label>
+        <name>Quokka__RA_InputErrorMessage</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- RA_InviteMessage1 --></label>
+        <name>Quokka__RA_InviteMessage1</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- RA_InviteMessage2 --></label>
+        <name>Quokka__RA_InviteMessage2</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- RA_InviteMessage3 --></label>
+        <name>Quokka__RA_InviteMessage3</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- RA_InviteMessage4 --></label>
+        <name>Quokka__RA_InviteMessage4</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- JobApplicationPage --></label>
+        <name>Quokka__RA_JobApplicationPage</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Job offer description --></label>
+        <name>Quokka__RA_JobOfferDescription</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Placeholder job offer description --></label>
+        <name>Quokka__RA_JobOfferDescriptionPlaceholder</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Edit Job Offer --></label>
+        <name>Quokka__RA_JobOfferEdit</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- RA_JobOfferName --></label>
+        <name>Quokka__RA_JobOfferName</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Placeholder Job Offer Name --></label>
+        <name>Quokka__RA_JobOfferNamePlaceholder</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- JobOfferPage --></label>
+        <name>Quokka__RA_JobOfferPage</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Job Offer Posting End Date --></label>
+        <name>Quokka__RA_JobOfferPostingEndDate</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Infotip Job Offer Posting End Date --></label>
+        <name>Quokka__RA_JobOfferPostingEndDateInfotip</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Job offer post start date --></label>
+        <name>Quokka__RA_JobOfferPostingStartDate</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Infotip JobOffer Posting Start Date --></label>
+        <name>Quokka__RA_JobOfferPostingStartDateInfotip</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Job Offer Wizard --></label>
+        <name>Quokka__RA_JobOfferWizardTitle</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Language --></label>
+        <name>Quokka__RA_Language</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Languages not chosen error message --></label>
+        <name>Quokka__RA_LanguagesNotChosenErrorMessage</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Languages not chosen error title --></label>
+        <name>Quokka__RA_LanguagesNotChosenErrorTitle</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Location name --></label>
+        <name>Quokka__RA_LocationName</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Location name already exists --></label>
+        <name>Quokka__RA_LocationNameExistsMessage</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Location Name Placeholder --></label>
+        <name>Quokka__RA_LocationNamePlaceholder</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Location set --></label>
+        <name>Quokka__RA_LocationSet</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Location Set Country --></label>
+        <name>Quokka__RA_LocationSetCountry</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Location Set Name --></label>
+        <name>Quokka__RA_LocationSetName</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- New Location Set Placeholder --></label>
+        <name>Quokka__RA_LocationSetNewPlaceholder</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Placeholder location set search --></label>
+        <name>Quokka__RA_LocationSetSearchPlaceholder</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Locations --></label>
+        <name>Quokka__RA_Locations</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Logo url --></label>
+        <name>Quokka__RA_LogoUrl</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Logo URL Infotip --></label>
+        <name>Quokka__RA_LogoUrlInfotip</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Name --></label>
+        <name>Quokka__RA_Name</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Needed_qualities --></label>
+        <name>Quokka__RA_NeededQualities</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Needed_qualities placeholder --></label>
+        <name>Quokka__RA_NeededQualitiesPlaceholder</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- New --></label>
+        <name>Quokka__RA_New</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Next --></label>
+        <name>Quokka__RA_Next</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Nice_to_have_qualities --></label>
+        <name>Quokka__RA_NiceToHaveQualities</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Nice to have qualities placeholder --></label>
+        <name>Quokka__RA_NiceToHaveQualitiesPlaceholder</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Position --></label>
+        <name>Quokka__RA_Position</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Position name --></label>
+        <name>Quokka__RA_PositionName</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Position name placeholder --></label>
+        <name>Quokka__RA_PositionNamePlaceholder</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Placeholder position search --></label>
+        <name>Quokka__RA_PositionSearchPlaceholder</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Previous --></label>
+        <name>Quokka__RA_Previous</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Recruitment end date --></label>
+        <name>Quokka__RA_RecruitmentEndDate</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Infotip recru end date --></label>
+        <name>Quokka__RA_RecruitmentEndDateInfotip</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Recruitment start date --></label>
+        <name>Quokka__RA_RecruitmentStartDate</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Infotip recru start date --></label>
+        <name>Quokka__RA_RecruitmentStartDateInfotip</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Remote work --></label>
+        <name>Quokka__RA_RemoteWork</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Infotip remote work --></label>
+        <name>Quokka__RA_RemoteWorkInfotip</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Reset --></label>
+        <name>Quokka__RA_Reset</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Reset --></label>
+        <name>Quokka__RA_ResetLabel</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Reset Message Confirmation --></label>
+        <name>Quokka__RA_ResetMessage</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Reset New Job Offer --></label>
+        <name>Quokka__RA_ResetNewMessage</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Salary range --></label>
+        <name>Quokka__RA_SalaryRange</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Infotip salary range --></label>
+        <name>Quokka__RA_SalaryRangeInfotip</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Save --></label>
+        <name>Quokka__RA_Save</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Save and new --></label>
+        <name>Quokka__RA_SaveAndNew</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Search --></label>
+        <name>Quokka__RA_Search</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Search Location --></label>
+        <name>Quokka__RA_SearchLocation</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Select language --></label>
+        <name>Quokka__RA_SelectLanguage</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Select Location Set Country --></label>
+        <name>Quokka__RA_SelectLocationSetCountry</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Show --></label>
+        <name>Quokka__RA_Show</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Show All Records --></label>
+        <name>Quokka__RA_ShowAllRecords</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Show/Hide filters --></label>
+        <name>Quokka__RA_ShowHideFilters</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Show languages --></label>
+        <name>Quokka__RA_ShowLanguages</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Skill Name --></label>
+        <name>Quokka__RA_SkillName</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Skill name already exists --></label>
+        <name>Quokka__RA_SkillNameExistsMessage</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Skill Name Placeholder --></label>
+        <name>Quokka__RA_SkillNamePlaceholder</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Search Skill Name --></label>
+        <name>Quokka__RA_SkillNameSearch</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Search Skill --></label>
+        <name>Quokka__RA_SkillSearch</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Skill set --></label>
+        <name>Quokka__RA_SkillSet</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Skill set name --></label>
+        <name>Quokka__RA_SkillSetName</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Skill set name placeholder --></label>
+        <name>Quokka__RA_SkillSetNamePlaceholder</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Placeholder skill set search --></label>
+        <name>Quokka__RA_SkillSetSearchPlaceholder</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Skill Type --></label>
+        <name>Quokka__RA_SkillType</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Skill Type Search Placeholder --></label>
+        <name>Quokka__RA_SkillTypeSearchPlaceholder</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Skills --></label>
+        <name>Quokka__RA_Skills</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Stationary Work --></label>
+        <name>Quokka__RA_StationaryWork</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Stationary Work Infotip --></label>
+        <name>Quokka__RA_StationaryWorkInfotip</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Step 1 Label --></label>
+        <name>Quokka__RA_Step1Label</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Step 2 Label --></label>
+        <name>Quokka__RA_Step2Label</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Step 3 Label --></label>
+        <name>Quokka__RA_Step3Label</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- RA_Success --></label>
+        <name>Quokka__RA_Success</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Success Message Save JobOffer --></label>
+        <name>Quokka__RA_SuccessMessageSaveJobOffer</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Summary --></label>
+        <name>Quokka__RA_Summary</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Type --></label>
+        <name>Quokka__RA_Type</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Type of contracts --></label>
+        <name>Quokka__RA_TypeOfContracts</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Select Type of Contracts --></label>
+        <name>Quokka__RA_TypeOfContractsPlaceholder</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Type of work --></label>
+        <name>Quokka__RA_TypeOfWork</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Universal Location Name --></label>
+        <name>Quokka__RA_UniversalLocationName</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Is the location name universal across all languages? --></label>
+        <name>Quokka__RA_UniversalLocationNameAcrossLanguages</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Universal Skill Name --></label>
+        <name>Quokka__RA_UniversalSkillName</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Is the skill name universal across all languages? --></label>
+        <name>Quokka__RA_UniversalSkillNameAcrossLanguages</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- Warning --></label>
+        <name>Quokka__RA_Warning</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- We Offer --></label>
+        <name>Quokka__RA_WeOffer</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- We Offer placeholder --></label>
+        <name>Quokka__RA_WeOfferPlaceholder</name>
+    </customLabels>
+    <flowDefinitions>
+        <flows/>
+        <fullName>Amount_Auto_Calculate</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>Appointment_remainder_flow</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>Auto_Invoice_Creation</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>Bed_Status_flow</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows>
+            <customErrorMessages>
+                <developerName>Custom_Error</developerName>
+                <field>Bed__c</field>
+            </customErrorMessages>
+        </flows>
+        <fullName>Before_Save_Record_Triggered_Flow</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>Booking_Conformation_mail</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows>
+            <screens>
+                <fields>
+                    <name>Confirmation_Message</name>
+                </fields>
+                <name>Confirmation</name>
+            </screens>
+            <screens>
+                <fields>
+                    <inputParameters>
+                        <name>columns</name>
+                        <value/>
+                    </inputParameters>
+                    <inputParameters>
+                        <name>label</name>
+                        <value/>
+                    </inputParameters>
+                    <inputParameters>
+                        <name>minRowSelection</name>
+                        <value/>
+                    </inputParameters>
+                    <inputParameters>
+                        <name>selectionMode</name>
+                        <value/>
+                    </inputParameters>
+                    <inputParameters>
+                        <name>shouldDisplayLabel</name>
+                        <value/>
+                    </inputParameters>
+                    <name>Account_Data_Table</name>
+                </fields>
+                <name>Edit_Selected_Accounts</name>
+            </screens>
+        </flows>
+        <fullName>Bulk_Edit_Account_Custom_Fields</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>Calculate_Total_Amount</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>Feedback_Mail_By_Hotel_After_Check_Out</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows>
+            <textTemplates>
+                <name>InvoiceEmailTemplate</name>
+            </textTemplates>
+        </flows>
+        <fullName>Generate_Invoice_Flow</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows>
+            <screens>
+                <fields>
+                    <name>Doc</name>
+                </fields>
+                <fields>
+                    <inputParameters>
+                        <name>label</name>
+                        <value/>
+                    </inputParameters>
+                    <name>Resume</name>
+                </fields>
+                <name>Document</name>
+            </screens>
+            <screens>
+                <fields>
+                    <name>Edu</name>
+                </fields>
+                <fields>
+                    <name>el_11</name>
+                </fields>
+                <fields>
+                    <name>el_12</name>
+                </fields>
+                <name>Education</name>
+            </screens>
+            <screens>
+                <fields>
+                    <name>Interview</name>
+                </fields>
+                <fields>
+                    <name>el_17</name>
+                </fields>
+                <fields>
+                    <name>el_18</name>
+                </fields>
+                <fields>
+                    <name>el_19</name>
+                </fields>
+                <name>Interview_Information</name>
+            </screens>
+            <screens>
+                <fields>
+                    <name>el_16</name>
+                </fields>
+                <name>Job_Offer</name>
+            </screens>
+            <screens>
+                <fields>
+                    <name>Personal_Info</name>
+                </fields>
+                <fields>
+                    <name>el_0</name>
+                </fields>
+                <fields>
+                    <name>el_1</name>
+                </fields>
+                <fields>
+                    <name>el_2</name>
+                </fields>
+                <fields>
+                    <name>el_3</name>
+                </fields>
+                <fields>
+                    <name>el_4</name>
+                </fields>
+                <fields>
+                    <name>el_5</name>
+                </fields>
+                <name>Personal_Information</name>
+            </screens>
+            <screens>
+                <fields>
+                    <name>Professional_Info</name>
+                </fields>
+                <fields>
+                    <name>el_10</name>
+                </fields>
+                <fields>
+                    <name>el_6</name>
+                </fields>
+                <fields>
+                    <name>el_7</name>
+                </fields>
+                <fields>
+                    <name>el_8</name>
+                </fields>
+                <fields>
+                    <name>el_9</name>
+                </fields>
+                <name>Professional_Information</name>
+            </screens>
+            <screens>
+                <fields>
+                    <name>Salary</name>
+                </fields>
+                <fields>
+                    <name>el_13</name>
+                </fields>
+                <fields>
+                    <name>el_14</name>
+                </fields>
+                <fields>
+                    <name>el_15</name>
+                </fields>
+                <name>Salary_Information</name>
+            </screens>
+        </flows>
+        <fullName>Job_Application_Flow</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>Reward_Points_Flow</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows>
+            <customErrorMessages>
+                <developerName>Room_Status_Error</developerName>
+            </customErrorMessages>
+        </flows>
+        <fullName>Room_Availability_Validation</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>dbt__Skill_ResourceExperience_Calculation_RTF</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>dbt__Submital_Flow_ATS_APP_RTF</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>dbt__Submittal_Object_Duplicate_Field_Update_RTF</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows>
+            <textTemplates>
+                <name>Resource_Email_Body</name>
+            </textTemplates>
+        </flows>
+        <fullName>dbt__Submittal_Object_Send_Notification_Email_alert_RTF</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>sfdc_default_ReportExport_Protection_Flow</fullName>
+    </flowDefinitions>
+    <quickActions>
+        <label><!-- LogACall --></label>
+        <name>LogACall</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewAccount --></label>
+        <name>NewAccount</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewCase --></label>
+        <name>NewCase</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewContact --></label>
+        <name>NewContact</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewEvent --></label>
+        <name>NewEvent</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewGroup --></label>
+        <name>NewGroup</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewLead --></label>
+        <name>NewLead</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewNote --></label>
+        <name>NewNote</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewOpportunity --></label>
+        <name>NewOpportunity</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewTask --></label>
+        <name>NewTask</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- SendEmail --></label>
+        <name>SendEmail</name>
+    </quickActions>
+    <reportTypes>
+        <description><!-- Booking report --></description>
+        <label><!-- Booking report --></label>
+        <name>Booking_report</name>
+        <sections>
+            <label><!-- Bookings --></label>
+            <name>Bookings</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Program Definition Spring &apos;24 --></description>
+        <label><!-- Program Definition Spring &apos;24 --></label>
+        <name>Program_Definition_sfdcSESv60</name>
+        <sections>
+            <columns>
+                <label><!-- Added by --></label>
+                <name>Added by</name>
+            </columns>
+            <columns>
+                <label><!-- Is Outcome --></label>
+                <name>Is Outcome</name>
+            </columns>
+            <columns>
+                <label><!-- Program Name --></label>
+                <name>Program Name</name>
+            </columns>
+            <columns>
+                <label><!-- Program Type --></label>
+                <name>Program Type</name>
+            </columns>
+            <columns>
+                <label><!-- Target Day --></label>
+                <name>Target Day</name>
+            </columns>
+            <columns>
+                <label><!-- Target Result --></label>
+                <name>Target Result</name>
+            </columns>
+            <label><!-- Program Task Definitions --></label>
+            <name>Program Task Definitions</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Program Definition Summer &apos;24 --></description>
+        <label><!-- Program Definition Summer &apos;24 --></label>
+        <name>Program_Definition_sfdcSESv61</name>
+        <sections>
+            <columns>
+                <label><!-- Added by --></label>
+                <name>Added by</name>
+            </columns>
+            <columns>
+                <label><!-- Is Outcome --></label>
+                <name>Is Outcome</name>
+            </columns>
+            <columns>
+                <label><!-- Program Name --></label>
+                <name>Program Name</name>
+            </columns>
+            <columns>
+                <label><!-- Program Type --></label>
+                <name>Program Type</name>
+            </columns>
+            <columns>
+                <label><!-- Target Day --></label>
+                <name>Target Day</name>
+            </columns>
+            <columns>
+                <label><!-- Target Result --></label>
+                <name>Target Result</name>
+            </columns>
+            <label><!-- Program Task Definitions --></label>
+            <name>Program Task Definitions</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Program Progress Spring &apos;24 --></description>
+        <label><!-- Program Progress Spring &apos;24 --></label>
+        <name>Program_Progress_sfdcSESv60</name>
+        <sections>
+            <columns>
+                <label><!-- Completed On Day --></label>
+                <name>Completed On Day</name>
+            </columns>
+            <columns>
+                <label><!-- Completion Rate --></label>
+                <name>Completion Rate</name>
+            </columns>
+            <columns>
+                <label><!-- Completion Status --></label>
+                <name>Completion Status</name>
+            </columns>
+            <columns>
+                <label><!-- Days in Progress --></label>
+                <name>Days in Progress</name>
+            </columns>
+            <columns>
+                <label><!-- Email --></label>
+                <name>Email</name>
+            </columns>
+            <columns>
+                <label><!-- Manager --></label>
+                <name>Manager</name>
+            </columns>
+            <columns>
+                <label><!-- Outcome Progress --></label>
+                <name>Outcome Progress</name>
+            </columns>
+            <columns>
+                <label><!-- Program Name --></label>
+                <name>Program Name</name>
+            </columns>
+            <columns>
+                <label><!-- Program Type --></label>
+                <name>Program Type</name>
+            </columns>
+            <columns>
+                <label><!-- Total Days --></label>
+                <name>Total Days</name>
+            </columns>
+            <columns>
+                <label><!-- User --></label>
+                <name>User</name>
+            </columns>
+            <label><!-- Program Progress --></label>
+            <name>Program Progress</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Program Progress Summer &apos;24 --></description>
+        <label><!-- Program Progress Summer &apos;24 --></label>
+        <name>Program_Progress_sfdcSESv61</name>
+        <sections>
+            <columns>
+                <label><!-- Completed On Day --></label>
+                <name>Completed On Day</name>
+            </columns>
+            <columns>
+                <label><!-- Completion Rate --></label>
+                <name>Completion Rate</name>
+            </columns>
+            <columns>
+                <label><!-- Completion Status --></label>
+                <name>Completion Status</name>
+            </columns>
+            <columns>
+                <label><!-- Days in Progress --></label>
+                <name>Days in Progress</name>
+            </columns>
+            <columns>
+                <label><!-- Email --></label>
+                <name>Email</name>
+            </columns>
+            <columns>
+                <label><!-- Manager --></label>
+                <name>Manager</name>
+            </columns>
+            <columns>
+                <label><!-- Outcome Progress --></label>
+                <name>Outcome Progress</name>
+            </columns>
+            <columns>
+                <label><!-- Program Name --></label>
+                <name>Program Name</name>
+            </columns>
+            <columns>
+                <label><!-- Program Type --></label>
+                <name>Program Type</name>
+            </columns>
+            <columns>
+                <label><!-- Total Days --></label>
+                <name>Total Days</name>
+            </columns>
+            <columns>
+                <label><!-- User --></label>
+                <name>User</name>
+            </columns>
+            <label><!-- Program Progress --></label>
+            <name>Program Progress</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Program Item Progress Spring &apos;24 --></description>
+        <label><!-- Program Item Progress Spring &apos;24 --></label>
+        <name>Program_Task_Progress_sfdcSESv60</name>
+        <sections>
+            <columns>
+                <label><!-- Completion Rate --></label>
+                <name>Completion Rate</name>
+            </columns>
+            <columns>
+                <label><!-- Created By --></label>
+                <name>Created By</name>
+            </columns>
+            <columns>
+                <label><!-- Days in Progress --></label>
+                <name>Days in Progress</name>
+            </columns>
+            <columns>
+                <label><!-- Days to Complete --></label>
+                <name>Days to Complete</name>
+            </columns>
+            <columns>
+                <label><!-- Email --></label>
+                <name>Email</name>
+            </columns>
+            <columns>
+                <label><!-- Is Outcome --></label>
+                <name>Is Outcome</name>
+            </columns>
+            <columns>
+                <label><!-- Manager --></label>
+                <name>Manager</name>
+            </columns>
+            <columns>
+                <label><!-- Milestone Target --></label>
+                <name>Milestone Target</name>
+            </columns>
+            <columns>
+                <label><!-- Minimum Sample Size --></label>
+                <name>Minimum Sample Size</name>
+            </columns>
+            <columns>
+                <label><!-- Program Name --></label>
+                <name>Program Name</name>
+            </columns>
+            <columns>
+                <label><!-- Program Status --></label>
+                <name>Program Status</name>
+            </columns>
+            <columns>
+                <label><!-- Program Task --></label>
+                <name>Program Task</name>
+            </columns>
+            <columns>
+                <label><!-- Program Task Name --></label>
+                <name>Program Task Name</name>
+            </columns>
+            <columns>
+                <label><!-- Program Task Progress ID --></label>
+                <name>Program Task Progress ID</name>
+            </columns>
+            <columns>
+                <label><!-- Program Type --></label>
+                <name>Program Type</name>
+            </columns>
+            <columns>
+                <label><!-- Section --></label>
+                <name>Section</name>
+            </columns>
+            <columns>
+                <label><!-- Section Name --></label>
+                <name>Section Name</name>
+            </columns>
+            <columns>
+                <label><!-- Target Day --></label>
+                <name>Target Day</name>
+            </columns>
+            <columns>
+                <label><!-- Task Category --></label>
+                <name>Task Category</name>
+            </columns>
+            <columns>
+                <label><!-- User --></label>
+                <name>User</name>
+            </columns>
+            <label><!-- Program Task Progress --></label>
+            <name>Program Task Progress</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Program Item Progress Summer &apos;24 --></description>
+        <label><!-- Program Item Progress Summer &apos;24 --></label>
+        <name>Program_Task_Progress_sfdcSESv61</name>
+        <sections>
+            <columns>
+                <label><!-- Completion Rate --></label>
+                <name>Completion Rate</name>
+            </columns>
+            <columns>
+                <label><!-- Created By --></label>
+                <name>Created By</name>
+            </columns>
+            <columns>
+                <label><!-- Days in Progress --></label>
+                <name>Days in Progress</name>
+            </columns>
+            <columns>
+                <label><!-- Days to Complete --></label>
+                <name>Days to Complete</name>
+            </columns>
+            <columns>
+                <label><!-- Email --></label>
+                <name>Email</name>
+            </columns>
+            <columns>
+                <label><!-- Is Outcome --></label>
+                <name>Is Outcome</name>
+            </columns>
+            <columns>
+                <label><!-- Manager --></label>
+                <name>Manager</name>
+            </columns>
+            <columns>
+                <label><!-- Milestone Target --></label>
+                <name>Milestone Target</name>
+            </columns>
+            <columns>
+                <label><!-- Minimum Sample Size --></label>
+                <name>Minimum Sample Size</name>
+            </columns>
+            <columns>
+                <label><!-- Program Name --></label>
+                <name>Program Name</name>
+            </columns>
+            <columns>
+                <label><!-- Program Status --></label>
+                <name>Program Status</name>
+            </columns>
+            <columns>
+                <label><!-- Program Task --></label>
+                <name>Program Task</name>
+            </columns>
+            <columns>
+                <label><!-- Program Task Name --></label>
+                <name>Program Task Name</name>
+            </columns>
+            <columns>
+                <label><!-- Program Task Progress ID --></label>
+                <name>Program Task Progress ID</name>
+            </columns>
+            <columns>
+                <label><!-- Program Type --></label>
+                <name>Program Type</name>
+            </columns>
+            <columns>
+                <label><!-- Section --></label>
+                <name>Section</name>
+            </columns>
+            <columns>
+                <label><!-- Section Name --></label>
+                <name>Section Name</name>
+            </columns>
+            <columns>
+                <label><!-- Target Day --></label>
+                <name>Target Day</name>
+            </columns>
+            <columns>
+                <label><!-- Task Category --></label>
+                <name>Task Category</name>
+            </columns>
+            <columns>
+                <label><!-- User --></label>
+                <name>User</name>
+            </columns>
+            <label><!-- Program Task Progress --></label>
+            <name>Program Task Progress</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Project with Story with Task --></description>
+        <label><!-- Project with Story with Task --></label>
+        <name>Project_with_Story_with_Task</name>
+        <sections>
+            <label><!-- Project --></label>
+            <name>Project</name>
+        </sections>
+        <sections>
+            <label><!-- Story --></label>
+            <name>Story</name>
+        </sections>
+        <sections>
+            <label><!-- Task --></label>
+            <name>Task</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Orchestration Run Logs Spring &apos;24 --></description>
+        <label><!-- Orchestration Run Logs Spring &apos;24 --></label>
+        <name>flow_orchestration_log_ootb_crt_two_four_eight</name>
+        <sections>
+            <label><!-- Orchestration Run Log --></label>
+            <name>Orchestration Run Log</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Orchestration Runs Spring &apos;24 --></description>
+        <label><!-- Orchestration Runs Spring &apos;24 --></label>
+        <name>flow_orchestration_run_ootb_crt_two_four_eight</name>
+        <sections>
+            <label><!-- Orchestration Runs --></label>
+            <name>Orchestration Runs</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Orchestration Stage Runs Spring &apos;24 --></description>
+        <label><!-- Orchestration Stage Runs Spring &apos;24 --></label>
+        <name>flow_orchestration_stage_run_ootb_crt_two_four_eight</name>
+        <sections>
+            <label><!-- Orchestration Stage Runs --></label>
+            <name>Orchestration Stage Runs</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Orchestration Step Runs Spring &apos;24 --></description>
+        <label><!-- Orchestration Step Runs Spring &apos;24 --></label>
+        <name>flow_orchestration_step_run_ootb_crt_two_four_eight</name>
+        <sections>
+            <label><!-- Orchestration Step Runs --></label>
+            <name>Orchestration Step Runs</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Orchestration Work Items Spring &apos;24 --></description>
+        <label><!-- Orchestration Work Items Spring &apos;24 --></label>
+        <name>flow_orchestration_work_item_ootb_crt_two_four_eight</name>
+        <sections>
+            <columns>
+                <label><!-- Orchestration Step Run: Label --></label>
+                <name>Orchestration Step Run: Label</name>
+            </columns>
+            <columns>
+                <label><!-- Orchestration Step Run: Name --></label>
+                <name>Orchestration Step Run: Name</name>
+            </columns>
+            <columns>
+                <label><!-- Orchestration Step Run: Status --></label>
+                <name>Orchestration Step Run: Status</name>
+            </columns>
+            <label><!-- Orchestration Step Runs --></label>
+            <name>Orchestration Step Runs</name>
+        </sections>
+        <sections>
+            <columns>
+                <label><!-- Assigned Group or Queue --></label>
+                <name>Assigned Group or Queue</name>
+            </columns>
+            <columns>
+                <label><!-- Assigned User --></label>
+                <name>Assigned User</name>
+            </columns>
+            <label><!-- Orchestration Work Items --></label>
+            <name>Orchestration Work Items</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Screen Flows --></description>
+        <label><!-- Screen Flows --></label>
+        <name>screen_flows_prebuilt_crt</name>
+        <sections>
+            <label><!-- Flow Interview Log Entries --></label>
+            <name>Flow Interview Log Entries</name>
+        </sections>
+        <sections>
+            <label><!-- Flow Interview Logs --></label>
+            <name>Flow Interview Logs</name>
+        </sections>
+    </reportTypes>
+</Translations>

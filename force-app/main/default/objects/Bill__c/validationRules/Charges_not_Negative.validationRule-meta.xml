@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Charges_not_Negative</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR(
+    Bed_Charges__c &lt;= 0,
+    Consultation_Fee__c &lt;= 0,
+    Medicine_Charges__c &lt;= 0,
+    Medicine_Cost__c &lt;= 0,
+    Other_Charges__c &lt;= 0,
+    Room_Charge__c &lt;= 0,
+    Treatment_Charges__c &lt;= 0
+)</errorConditionFormula>
+    <errorMessage>Charges Can’t be Negative......</errorMessage>
+</ValidationRule>

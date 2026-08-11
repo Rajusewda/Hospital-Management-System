@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Specialization__c</fullName>
+    <label>Specialization</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Department__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>General Physician</fullName>
+                <default>false</default>
+                <label>General Physician</label>
+            </value>
+            <value>
+                <fullName>Internal Medicine Specialist</fullName>
+                <default>false</default>
+                <label>Internal Medicine Specialist</label>
+            </value>
+            <value>
+                <fullName>Interventional Cardiologist</fullName>
+                <default>false</default>
+                <label>Interventional Cardiologist</label>
+            </value>
+            <value>
+                <fullName>Non-Invasive Cardiologist</fullName>
+                <default>false</default>
+                <label>Non-Invasive Cardiologist</label>
+            </value>
+            <value>
+                <fullName>Cardiac Surgeon</fullName>
+                <default>false</default>
+                <label>Cardiac Surgeon</label>
+            </value>
+            <value>
+                <fullName>Orthopedic Surgeon</fullName>
+                <default>false</default>
+                <label>Orthopedic Surgeon</label>
+            </value>
+            <value>
+                <fullName>Joint Replacement Specialist</fullName>
+                <default>false</default>
+                <label>Joint Replacement Specialist</label>
+            </value>
+            <value>
+                <fullName>Spine Specialist</fullName>
+                <default>false</default>
+                <label>Spine Specialist</label>
+            </value>
+            <value>
+                <fullName>Sports Medicine Specialist</fullName>
+                <default>false</default>
+                <label>Sports Medicine Specialist</label>
+            </value>
+            <value>
+                <fullName>Neurologist</fullName>
+                <default>false</default>
+                <label>Neurologist</label>
+            </value>
+            <value>
+                <fullName>Neurosurgeon</fullName>
+                <default>false</default>
+                <label>Neurosurgeon</label>
+            </value>
+            <value>
+                <fullName>Stroke Specialist</fullName>
+                <default>false</default>
+                <label>Stroke Specialist</label>
+            </value>
+            <value>
+                <fullName>Pediatrician</fullName>
+                <default>false</default>
+                <label>Pediatrician</label>
+            </value>
+            <value>
+                <fullName>Neonatologist</fullName>
+                <default>false</default>
+                <label>Neonatologist</label>
+            </value>
+            <value>
+                <fullName>Pediatric Surgeon</fullName>
+                <default>false</default>
+                <label>Pediatric Surgeon</label>
+            </value>
+            <value>
+                <fullName>Gynecologist</fullName>
+                <default>false</default>
+                <label>Gynecologist</label>
+            </value>
+            <value>
+                <fullName>Obstetrician</fullName>
+                <default>false</default>
+                <label>Obstetrician</label>
+            </value>
+            <value>
+                <fullName>Fertility Specialist</fullName>
+                <default>false</default>
+                <label>Fertility Specialist</label>
+            </value>
+            <value>
+                <fullName>Dermatologist</fullName>
+                <default>false</default>
+                <label>Dermatologist</label>
+            </value>
+            <value>
+                <fullName>Cosmetic Dermatologist</fullName>
+                <default>false</default>
+                <label>Cosmetic Dermatologist</label>
+            </value>
+            <value>
+                <fullName>ENT Specialist</fullName>
+                <default>false</default>
+                <label>ENT Specialist</label>
+            </value>
+            <value>
+                <fullName>Head &amp; Neck Surgeon</fullName>
+                <default>false</default>
+                <label>Head &amp; Neck Surgeon</label>
+            </value>
+            <value>
+                <fullName>Ophthalmologist</fullName>
+                <default>false</default>
+                <label>Ophthalmologist</label>
+            </value>
+            <value>
+                <fullName>Retina Specialist</fullName>
+                <default>false</default>
+                <label>Retina Specialist</label>
+            </value>
+            <value>
+                <fullName>Cataract Surgeon</fullName>
+                <default>false</default>
+                <label>Cataract Surgeon</label>
+            </value>
+            <value>
+                <fullName>Emergency Physician</fullName>
+                <default>false</default>
+                <label>Emergency Physician</label>
+            </value>
+            <value>
+                <fullName>Trauma Specialist</fullName>
+                <default>false</default>
+                <label>Trauma Specialist</label>
+            </value>
+            <value>
+                <fullName>General Surgeon</fullName>
+                <default>false</default>
+                <label>General Surgeon</label>
+            </value>
+            <value>
+                <fullName>Laparoscopic Surgeon</fullName>
+                <default>false</default>
+                <label>Laparoscopic Surgeon</label>
+            </value>
+            <value>
+                <fullName>Gastrointestinal Surgeon</fullName>
+                <default>false</default>
+                <label>Gastrointestinal Surgeon</label>
+            </value>
+            <value>
+                <fullName>Intensivist</fullName>
+                <default>false</default>
+                <label>Intensivist</label>
+            </value>
+            <value>
+                <fullName>Critical Care Specialist</fullName>
+                <default>false</default>
+                <label>Critical Care Specialist</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>General Surgery</controllingFieldValue>
+            <valueName>General Surgeon</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>General Surgery</controllingFieldValue>
+            <valueName>Laparoscopic Surgeon</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>General Surgery</controllingFieldValue>
+            <valueName>Gastrointestinal Surgeon</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>General Medicine</controllingFieldValue>
+            <controllingFieldValue>Emergency Medicine</controllingFieldValue>
+            <valueName>General Physician</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>General Medicine</controllingFieldValue>
+            <valueName>Internal Medicine Specialist</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ICU</controllingFieldValue>
+            <valueName>Intensivist</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ICU</controllingFieldValue>
+            <valueName>Critical Care Specialist</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cardiology</controllingFieldValue>
+            <valueName>Interventional Cardiologist</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cardiology</controllingFieldValue>
+            <valueName>Non-Invasive Cardiologist</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cardiology</controllingFieldValue>
+            <valueName>Cardiac Surgeon</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Orthopedics</controllingFieldValue>
+            <valueName>Orthopedic Surgeon</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Orthopedics</controllingFieldValue>
+            <valueName>Joint Replacement Specialist</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Orthopedics</controllingFieldValue>
+            <valueName>Spine Specialist</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Orthopedics</controllingFieldValue>
+            <valueName>Sports Medicine Specialist</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Neurology</controllingFieldValue>
+            <controllingFieldValue>Pediatrics</controllingFieldValue>
+            <valueName>Neurologist</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Neurology</controllingFieldValue>
+            <valueName>Neurosurgeon</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Neurology</controllingFieldValue>
+            <valueName>Stroke Specialist</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pediatrics</controllingFieldValue>
+            <valueName>Pediatrician</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pediatrics</controllingFieldValue>
+            <valueName>Pediatric Surgeon</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Gynecology &amp; Obstetrics</controllingFieldValue>
+            <valueName>Gynecologist</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Gynecology &amp; Obstetrics</controllingFieldValue>
+            <valueName>Obstetrician</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Gynecology &amp; Obstetrics</controllingFieldValue>
+            <valueName>Fertility Specialist</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Dermatology</controllingFieldValue>
+            <valueName>Dermatologist</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Dermatology</controllingFieldValue>
+            <valueName>Cosmetic Dermatologist</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ENT</controllingFieldValue>
+            <valueName>ENT Specialist</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ENT</controllingFieldValue>
+            <valueName>Head &amp; Neck Surgeon</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Ophthalmology</controllingFieldValue>
+            <valueName>Ophthalmologist</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Ophthalmology</controllingFieldValue>
+            <valueName>Retina Specialist</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Ophthalmology</controllingFieldValue>
+            <valueName>Cataract Surgeon</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Emergency Medicine</controllingFieldValue>
+            <valueName>Trauma Specialist</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

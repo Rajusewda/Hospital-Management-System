@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Age__c</fullName>
+    <formula>DATE (
+  YEAR (TODAY ()) - (
+    IF (
+      OR (
+        MONTH (TODAY ()) &lt; MONTH (DOB__c),
+        AND (MONTH (TODAY ()) = MONTH (DOB__c), DAY (TODAY ()) &lt; DAY (DOB__c))
+      ),
+      1,
+      0
+    )
+  ),
+  MONTH (DOB__c),
+  DAY (DOB__c)
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Age</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

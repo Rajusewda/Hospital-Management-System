@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Room_Not_Vacant</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+ISNEW(),
+TEXT(Room__r.Status__c) &lt;&gt; &quot;Vacant-Clean&quot;
+)</errorConditionFormula>
+    <errorDisplayField>Room__c</errorDisplayField>
+    <errorMessage>Room is occupied or not vacant. Please select another room.</errorMessage>
+</ValidationRule>

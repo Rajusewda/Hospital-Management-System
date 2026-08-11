@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Service_Amount__c</fullName>
+    <label>Total Service Amount</label>
+    <summarizedField>Service_in_booking__c.Service_Total_Calc__c</summarizedField>
+    <summaryForeignKey>Service_in_booking__c.Booking__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

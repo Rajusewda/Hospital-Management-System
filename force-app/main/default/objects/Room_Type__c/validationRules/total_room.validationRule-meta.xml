@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>total_room</fullName>
+    <active>true</active>
+    <errorConditionFormula>Total_Rooms__c &lt; 0</errorConditionFormula>
+    <errorMessage>Total rooms cannot be negative.</errorMessage>
+</ValidationRule>

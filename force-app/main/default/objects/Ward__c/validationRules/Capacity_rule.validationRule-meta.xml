@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Capacity_rule</fullName>
+    <active>true</active>
+    <description>this validation rule prevents negative capacity of ward</description>
+    <errorConditionFormula>Capacity__c &gt;= 0</errorConditionFormula>
+    <errorDisplayField>Capacity__c</errorDisplayField>
+    <errorMessage>capacity can’t be negative 🫵🏻</errorMessage>
+</ValidationRule>
