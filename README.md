@@ -3,6 +3,17 @@
 A Salesforce app (Lightning Web Components + Apex) for managing patients, doctors,
 appointments, admissions, wards, beds, treatments, and billing.
 
+
+## Screenshots
+
+| Dashboard | Patient Admission |
+|---|---|
+| ![Dashboard](docs/screenshots/dashboard.png) | ![Admission](docs/screenshots/admission.png) |
+
+| Book Appointment | Billing |
+|---|---|
+| ![Appointment](docs/screenshots/appointment.png) | ![Billing](docs/screenshots/billing.png) |
+
 ## What's in this repo
 
 ```
